@@ -1,0 +1,32 @@
+.header {
+    height: 100px;
+    background-color: lightskyblue;
+    font-family: Consolas, "Courier New", monospace;
+    display: flex;
+}
+.header .title{
+    width: 20%;
+}
+.header .box-search{
+    width: 40%;
+    margin: auto;
+}
+.header .box-search input{
+    width: 300px;
+    height: 25px;
+    margin-left: 100px;
+}
+.header .name-tag{
+    width: 40%;
+    text-align: right;
+    margin: auto;
+}
+.header select {
+    width: 80px;
+    height: 28px;
+}
+.title button {
+    background-color: lightskyblue;
+    border: 1px solid lightskyblue;
+    margin-top: 10px;
+}

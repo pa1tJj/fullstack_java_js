@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Slider CSS</title>
+
+<style>
+body {
+    background: #111;
+    font-family: Arial, sans-serif;
+}
+
+.movie-slider {
+    width: 100%;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+.movie-track {
+    display: flex;
+    gap: 20px;
+    width: max-content;
+    animation: scrollMovie 35s linear infinite;
+}
+
+.movie-track:hover {
+    animation-play-state: paused;
+}
+
+.movie-card {
+    width: 220px;
+    background: #1c1f23;
+    color: #fff;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 0 1px #2a2e32;
+}
+
+.movie-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.movie-card h3 {
+    font-size: 15px;
+    margin: 8px 0;
+}
+
+.movie-card p {
+    font-size: 13px;
+    color: #ccc;
+    margin: 4px 0;
+}
+
+@keyframes scrollMovie {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="movie-slider">
+    <div class="movie-track">
+
+        <div class="movie-card">
+            <img src="https://picsum.photos/200/280?1" alt="">
+            <h3>One Piece</h3>
+            <p>⏱ Thời lượng: 24 phút</p>
+            <p>🎬 Thể loại: Hành động, Phiêu lưu</p>
+            <p>📺 Tập: 1100</p>
+        </div>
+
+        <div class="movie-card">
+            <img src="https://picsum.photos/200/280?2" alt="">
+            <h3>Naruto Shippuden</h3>
+            <p>⏱ Thời lượng: 23 phút</p>
+            <p>🎬 Thể loại: Ninja, Hành động</p>
+            <p>📺 Tập: 500</p>
+        </div>
+
+        <div class="movie-card">
+            <img src="https://picsum.photos/200/280?3" alt="">
+            <h3>Attack on Titan</h3>
+            <p>⏱ Thời lượng: 24 phút</p>
+            <p>🎬 Thể loại: Kịch tính</p>
+            <p>📺 Tập: 89</p>
+        </div>
+
+        <div class="movie-card">
+            <img src="https://picsum.photos/200/280?4" alt="">
+            <h3>Demon Slayer</h3>
+            <p>⏱ Thời lượng: 23 phút</p>
+            <p>🎬 Thể loại: Kiếm hiệp</p>
+            <p>📺 Tập: 55</p>
+        </div>
+
+        <!-- copy lại để chạy vô hạn -->
+        <div class="movie-card">
+            <img src="https://picsum.photos/200/280?1" alt="">
+            <h3>One Piece</h3>
+            <p>⏱ Thời lượng: 24 phút</p>
+            <p>🎬 Thể loại: Hành động, Phiêu lưu</p>
+            <p>📺 Tập: 1100</p>
+        </div>
+
+        <div class="movie-card">
+            <img src="https://picsum.photos/200/280?2" alt="">
+            <h3>Naruto Shippuden</h3>
+            <p>⏱ Thời lượng: 23 phút</p>
+            <p>🎬 Thể loại: Ninja, Hành động</p>
+            <p>📺 Tập: 500</p>
+        </div>
+
+    </div>
+</div>
+
+
+</body>
+</html>

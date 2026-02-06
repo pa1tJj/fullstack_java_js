@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin</title>
+    <link rel="stylesheet" href="./css/page_manager.css">
+</head>
+<body>
+    <div class="main">
+        <div id="header"></div>
+        <div class="box-search">
+            <div id="form-group">
+                <label for="">Name</label>
+                <input type="text" name="name" id="name"/>
+            </div>
+            <div id="form-group">
+                <label for="">Genre</label>
+                <select name="genre" id="genre">
+                    
+                </select>
+            </div>
+            <div id="form-group">
+                <label for="">Episode</label>
+                <input type="text" name="episode" id="episode"/>
+            </div>
+            <div id="form-group">
+                <button id="search">Search</button>
+            </div>
+        </div>
+        <h2>Movie List</h2>
+        <div class="table-list">
+            <table>
+                <thead>
+                    <th>STT</th>
+                    <th>Tên phim</th>
+                    <th>Thể loại</th>
+                    <th>Thời lượng</th>
+                    <th>Số tập</th>
+                    <th>Poster phim</th>
+                    <th>action</th>
+                </thead>
+                <tbody id="tbody">
+                    <tr>
+                        <td>1</td>
+                        <td>Your Name?</td>
+                        <td>Phim viễn tưởng, xuyên không</td>
+                        <td>1h30p</td>
+                        <td>1</td>
+                        <td>poster.png</td>
+                        <td><button class="btnUpdate" data-id="">update</button>|<button class="btnDelete" data-id="">delete</button></td>
+                    </tr>
+                </tbody>
+            </table>
+            <div>
+                <button id="btnAdd">ADD</button>
+            </div>
+        </div>
+    </div>
+    <div id="dialog-box"></div>
+    <div class="pagination"></div>
+    <div id="footer"></div>
+    <script src="./js/page_manager.js"></script>
+</body>
+</html>

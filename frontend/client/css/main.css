@@ -1,0 +1,44 @@
+
+@import url(movie-detail.css);
+.main {
+    flex: 1;
+    min-height: 85vh;
+}
+.body{
+    height: 70vh;
+}
+.body #content {
+    display: inline-flex;
+    margin-left: 100px;
+    margin-top: 20px;
+}
+.body #content .movie-card{
+    border-radius: 5px;
+    border: 1px solid dodgerblue;
+    box-shadow: 0 8px 5px royalblue;
+    margin-left: 20px;
+    width: 300px;
+    height: 420px;
+}
+.body #content .movie-card button {
+    width: 300px;
+    height: 420px;
+}
+
+.body #content .movie-card img {
+    width: 280px;
+    height: 260px;
+}
+
+.pagination{
+    margin-left: 700px;
+    width: 50px;
+    margin-top: 40px;
+}
+.pagination a{
+    text-decoration: none;
+    border: 2px solid black;
+    padding: 5px;
+    margin-left: 5px;
+    border-radius: 3px;
+}

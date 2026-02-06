@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin/edit movie</title>
+    <link rel="stylesheet" href="./css/edit.css">
+</head>
+<body>
+    <div class="main">
+        <h2>Data Movie</h2>
+        <div class="form-data">
+            <div class="form-group">
+                <label for="">Movie name</label>
+                <span><input type="text" name="name" id="name"></span>
+            </div>
+            <div class="form-group">
+                <label for="">Movie genre</label>
+                <span>
+                    <select name="genre" id="genre">
+                        <option value=""></option>
+                    </select>
+                </span>      
+            </div>
+            <div class="form-group">
+                <label for="">Movie duration</label>
+                <span><input type="text" name="duration" id="duration"></span>
+            </div>
+            <div class="form-group">
+                <label for="">movie episode</label>
+                <span><input type="text" name="episodes" id="episodes"></span>
+            </div>
+            <div class="form-group">
+                <label for="">movie poster</label>
+                <span>
+                    <input type="file" name="image" id="image"/>
+                    <img src="" width="100px" height="100px">
+                </span>
+            </div>
+            <div class="form-group">
+                <button id="btnEditMovie">EDIT</button>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="./js/edit.js"></script>
+</body>
+</html>
