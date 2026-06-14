@@ -10,17 +10,11 @@ import org.springframework.security.authentication.BadCredentialsException;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.GrantedAuthority;
-import org.springframework.security.core.authority.SimpleGrantedAuthority;
-import org.springframework.security.core.context.SecurityContextHolder;
-import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
-import com.jone.backfront.authentication.impl.MyUserDetails;
-import com.jone.backfront.authentication.impl.UserDetailsServiceImpl;
 import com.jone.backfront.authentication.jwt.JwtUtils;
-import com.jone.backfront.entity.RoleEntity;
 import com.jone.backfront.entity.UserEntity;
 import com.jone.backfront.model.JwtToken;
 import com.jone.backfront.model.UserDTO;
